@@ -1,0 +1,11 @@
+{
+  "title": "F+S Plus Halftone Generator",
+  "description": "This web application allows users to create, edit, and publish webpages effortlessly, catering to individuals and businesses seeking an online presence.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

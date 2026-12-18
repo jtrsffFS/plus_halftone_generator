@@ -1,0 +1,35 @@
+/* Akkurat LL TT Regular */
+@font-face {
+  font-family: 'Akkurat LL TT';
+  src: local('Akkurat LL TT Regular'), local('AkkuratLLTT-Regular');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Akkurat LL TT Bold */
+@font-face {
+  font-family: 'Akkurat LL TT';
+  src: local('Akkurat LL TT Bold'), local('AkkuratLLTT-Bold');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Global font enforcement */
+* {
+  font-family: 'Akkurat LL TT', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Explicitly prevent bold/heavy text */
+strong, b {
+  font-weight: 400;
+}
+
+/* h3 elements use Bold */
+h3 {
+  font-weight: 700;
+}
